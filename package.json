@@ -1,0 +1,15 @@
+{
+  "name": "telegram-second-brain",
+  "version": "1.0.0",
+  "description": "n8n template: send a video, a link or a few words to a Telegram bot, and get a Markdown note in your Google Drive folder.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node src/build.mjs --check && node --test test/nodes.test.mjs test/workflow.test.mjs",
+    "test:n8n": "node test/n8n/run.mjs"
+  },
+  "keywords": ["n8n", "n8n-template", "second-brain", "telegram-bot", "gemini", "google-drive", "obsidian", "markdown", "automation"]
+}

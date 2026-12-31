@@ -98,7 +98,9 @@ On the free tier Google can use what you send to improve its products. That incl
 
 ## What to expect
 
-One round on real pages with the real Gemini, 30 December 2026: 28 web pages, a YouTube video and a short text, each sent once with the prompt of this repository. Telegram and Drive were not part of this check.
+One round on real pages with the real Gemini, 30 December 2026: 28 web pages, a YouTube video and a short text, each sent once with the prompt of this repository. Telegram and Drive were not part of this check, they have their own round below.
+
+One round on my own n8n 2.50.7, 31 December 2026, with a real Telegram bot and a real Drive folder: a web page, a short text, a video, a page behind a login and an internal address. The first three became notes, and the text note was linked to the page note. The login page was reported as not read and the internal address was refused, with nothing saved for either. Each run ended about 5 s after the message for the page and the text, and 11 s for the video. That is one try each.
 
 | | |
 |---|---|
